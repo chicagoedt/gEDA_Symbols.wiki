@@ -7,3 +7,6 @@ My custom gEDA Symbol library is located at "~/gEDA_Component_Library". Therefor
 <br>
 <br>
 To confirm that this has worked, open gEDA Schematic Editor and on the text window one of the lines should read: Read user config file [/home/-YOUR USER NAME-/.gEDA/gafrc]  
+
+#More Questions Regarding gEDA?
+Checkout the FAQ on gEDA's [website](http://wiki.geda-project.org/geda:faq-gschem).
